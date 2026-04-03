@@ -1,0 +1,171 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Credit Risk Prediction System</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #28d322;
+}
+
+/* Sidebar */
+.sidebar {
+    position: fixed;
+    width: 250px;
+    height: 100%;
+    background-color: #18d311;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar img {
+    width: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.sidebar p {
+    text-align: center;
+    font-size: 14px;
+}
+
+.sidebar hr {
+    margin: 20px 0;
+    border: 0.5px solid #ccc;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 10px 0;
+}
+
+/* Main content */
+.main {
+    margin-left: 270px;
+    padding: 30px;
+}
+
+.title {
+    text-align: center;
+}
+
+.form-container {
+    margin-top: 30px;
+    display: flex;
+    gap: 40px;
+}
+
+.column {
+    flex: 1;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #14df0d;
+    color: white;
+    cursor: pointer;
+}
+
+.result {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <img src="C:/Users/Irfan Haider Attash/Documents/Credit-Scoring-Model/static/pic.jpg">
+    <h2>Irfan Haider</h2>
+    <p>AI / ML Engineer</p>
+
+    <hr>
+
+    <h3>About Me</h3>
+    <p>Final Year AI Student</p>
+    <p>Working on ML Projects</p>
+
+    <hr>
+
+    <h3>Skills</h3>
+    <ul>
+        <li>✔ Python</li>
+        <li>✔ Machine Learning</li>
+        <li>✔ Deep Learning</li>
+        <li>✔ Computer Vision</li>
+        <li>✔ Streamlit</li>
+    </ul>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+    <div class="title">
+        <h1>💳 Credit Risk Prediction System</h1>
+        <h3>Enter Applicant Details</h3>
+    </div>
+
+    <div class="form-container">
+
+        <div class="column">
+            <input type="number" placeholder="Income">
+            <input type="number" placeholder="Credit Amount">
+            <input type="number" placeholder="Annuity">
+            <input type="number" placeholder="Goods Price">
+            <input type="number" placeholder="Age">
+        </div>
+
+        <div class="column">
+            <input type="number" placeholder="Employment Years">
+            <input type="number" placeholder="Children">
+            <input type="number" placeholder="Family Members">
+            <input type="number" placeholder="EXT_SOURCE_1">
+            <input type="number" placeholder="EXT_SOURCE_2">
+            <input type="number" placeholder="EXT_SOURCE_3">
+        </div>
+
+    </div>
+
+    <button onclick="predict()">🔍 Predict Credit Risk</button>
+
+    <div class="result" id="result"></div>
+</div>
+
+<script>
+function predict() {
+    document.getElementById("result").innerHTML =
+        "✅ Good Credit (Low Risk) <br> Risk Score: 7%";
+}
+</script>
+
+</body>
+</html>
+```
